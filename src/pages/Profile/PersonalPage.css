@@ -1,0 +1,376 @@
+/* PersonalPage.css */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  background-color: #f8f9fa;
+}
+
+.profile-wrapper {
+  display: flex;
+  max-width: 1400px;
+  margin: 20px auto;
+  gap: 20px;
+  padding: 0 20px;
+  align-items: flex-start;
+}
+
+.profile-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #fff;
+}
+
+.profile-header {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  border-radius: 8px 8px 0 0;
+  overflow: visible;
+}
+
+.profile-header-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 150px;
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  border-radius: 8px 8px 0 0;
+}
+
+.profile-header-background::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.2) 0%, transparent 70%);
+  z-index: 1;
+}
+
+.profile-header-info {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 150px;
+  background-color: #fff;
+  padding: 0 30px 20px 30px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.profile-info {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+  z-index: 3;
+}
+
+.profile-photo {
+  position: absolute;
+  top: 75px;
+  left: 30px;
+  width: 150px;
+  height: 150px;
+  border: 5px solid #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+  z-index: 4;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.profile-photo:hover {
+  transform: scale(1.05);
+}
+
+.profile-photo .avatar {
+  border: none;
+  box-shadow: none;
+}
+
+.profile-details {
+  text-align: left;
+  flex: 1;
+  margin-left: 200px;
+}
+
+.profile-details h1 {
+  margin: 0 0 8px 0;
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.subtitle {
+  margin: 4px 0 8px 0;
+  color: #666;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.contact-info {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+  align-items: center;
+  color: #4facfe;
+  font-size: 14px;
+}
+
+.contact-info span {
+  color: #4facfe;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.contact-info span:hover {
+  color: #0073b1;
+}
+
+/* Separator */
+.contact-info span:not(:last-child)::after {
+  content: '•';
+  margin-left: 12px;
+  color: #4facfe;
+  font-weight: normal;
+}
+
+.profile-content {
+  display: flex;
+  padding: 20px;
+  background-color: #f8f9fa;
+  width: 100%;
+}
+
+.sidebar {
+  flex: 0 0 320px;
+}
+
+.sidebar-section {
+  background-color: #fff;
+  padding: 20px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.sidebar-section h3 {
+  margin: 0 0 15px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.sidebar-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar-section li {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+  font-size: 15px;
+  color: #333;
+}
+
+.person-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  flex: 1;
+}
+
+.person-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.person-details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  flex: 1;
+}
+
+.person-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #1a1a1a;
+  cursor: pointer;
+  transition: color 0.2s ease;
+  text-align: left;
+}
+
+.person-name:hover {
+  color: #0073b1;
+}
+
+.person-subtitle {
+  font-size: 12px;
+  color: #666;
+  line-height: 1.3;
+  margin-bottom: 4px;
+  text-align: left;
+}
+
+.connect-btn {
+  background-color: transparent;
+  color: #0073b1;
+  border: 1px solid #0073b1;
+  padding: 6px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  align-self: flex-start;
+}
+
+.connect-btn:hover {
+  background-color: #e8f4fb;
+  border-color: #005b8a;
+  color: #005b8a;
+}
+
+.connect-icon {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.sidebar-section button {
+  background-color: #0073b1;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.sidebar-section button:hover {
+  background-color: #005b8a;
+}
+
+.show-all {
+  width: 100%;
+  background-color: #f1f3f5;
+  color: #333;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.show-all:hover {
+  background-color: #e0e0e0;
+}
+
+.main-content {
+  flex: 1;
+}
+
+.main-content section {
+  background-color: #fff;
+  padding: 20px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.main-content h3 {
+  margin: 0 0 15px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.main-content p {
+  margin: 8px 0;
+  color: #4a4a4a;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.main-content button {
+  background-color: #0073b1;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.main-content button:hover {
+  background-color: #005b8a;
+}
+
+.education-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.education-item img {
+  margin-right: 12px;
+  width: 24px;
+  height: 24px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .profile-wrapper {
+    flex-direction: column;
+  }
+  
+  .sidebar {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .profile-wrapper {
+    padding: 0 10px;
+  }
+  
+  .profile-header-info {
+    padding: 0 20px 20px 20px;
+  }
+  
+  .profile-photo {
+    left: 20px;
+  }
+  
+  .profile-details {
+    margin-left: 180px;
+  }
+}
